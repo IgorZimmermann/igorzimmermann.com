@@ -21,9 +21,12 @@
 		"typescript": "5.9.2"
 	},
 	"pnpm": {
-		"overrides": {
-			"@strapi/admin": "5.31.3",
-			"@strapi/content-manager": "5.31.3"
-		}
+		"onlyBuiltDependencies": [
+			"@apollo/protobufjs",
+			"@swc/core",
+			"core-js-pure",
+			"esbuild",
+			"sharp"
+		]
 	}
 }
